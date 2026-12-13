@@ -1,0 +1,23 @@
+# Sensitive local database credentials (never commit to GitHub)
+db.properties
+
+# Compiled Java bytecode
+bin/
+*.class
+
+# Note: Keep lib/mysql-connector-j-*.jar tracked so teammates have the JDBC driver out of the box.
+
+# IDE & Editor files
+.idea/
+*.iml
+out/
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS & Log files
+.DS_Store
+Thumbs.db
+*.log
+data/*_export.csv

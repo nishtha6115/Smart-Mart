@@ -1,0 +1,11 @@
+# Product Catalog Data: ID,Name,Price,Stock,Category,ExtraAttribute
+P104,Noise-Cancelling Headphones,4500.00,12,Electronics,12
+P103,Mechanical Keyboard,2800.00,15,Electronics,12
+P106,Denim Slim Jeans,1999.00,20,Clothing,32
+P105,Cotton Casual Shirt,1200.00,24,Clothing,L
+P110,Laptop Backpack,1499.00,22,Accessories,N/A
+P102,Wireless Mouse,850.00,28,Electronics,12
+P101,Gaming Laptop,65000.00,8,Electronics,24
+P108,Stainless Water Bottle,650.00,40,Accessories,N/A
+P107,Sports Hoodie,1600.00,18,Clothing,XL
+P109,Ergonomic Desk Mat,499.00,35,Accessories,N/A

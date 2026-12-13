@@ -1,0 +1,11 @@
+# MySQL JDBC Configuration Template for Smart Mart
+# ---------------------------------------------------------------------------
+# SETUP INSTRUCTIONS FOR TEAMMATES:
+# 1. Copy this file and rename the copy to: db.properties
+# 2. Replace YOUR_MYSQL_PASSWORD with your local MySQL root (or user) password.
+# 3. NEVER commit your actual db.properties file to GitHub (.gitignore excludes it).
+# ---------------------------------------------------------------------------
+
+db.url=jdbc:mysql://localhost:3306/smart_mart?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+db.user=root
+db.password=YOUR_MYSQL_PASSWORD
